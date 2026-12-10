@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "nasutitermes-triodiae",
+  "domain": "biosphere",
+  "asset_kind": "fauna",
+  "work_packet": "TW-17",
+  "entity_iri": "https://ecopunk.org/entity/taxa/nasutitermes-triodiae",
+  "entry_source": "source/nasutitermes-triodiae.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "fiction": false
+}

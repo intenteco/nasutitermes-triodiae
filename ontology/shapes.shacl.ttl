@@ -1,0 +1,18 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ecopunk:nasutitermes_triodiae_Shape a sh:NodeShape ;
+    sh:targetClass ecopunk:TaxonEmbodiment ;
+    sh:property [
+        sh:path ecopunk:adultBodyLengthM ;
+        sh:datatype xsd:double ;
+        sh:minInclusive 0.00350 ;
+        sh:maxInclusive 0.00675 ;
+    ] ;
+    sh:property [
+        sh:path ecopunk:adultMassKg ;
+        sh:datatype xsd:double ;
+        sh:minInclusive 0.00000200 ;
+        sh:maxInclusive 0.00001250 ;
+    ] .

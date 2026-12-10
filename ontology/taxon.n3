@@ -1,0 +1,21 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/nasutitermes-triodiae> a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Nasutitermes triodiae" ;
+    dwc:vernacularName "Cathedral termite" ;
+    dwc:family "Termitidae" ;
+    dwc:order "Blattodea" ;
+    ecopunk:adultBodyLengthM "0.005"^^xsd:double ;
+    ecopunk:adultMassKg "5e-06"^^xsd:double ;
+    ecopunk:bodyPlan "hexapod" ;
+    ecopunk:note "pale nasute soldier with a projecting snout; mound is not baked. Dimensions are published handbook midpoints for rigging, not a survey of a private site. Observation is non-violent." .
+
+<https://ecopunk.org/entity/taxa/nasutitermes-triodiae> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#trigger_buzz_pollination> ,
+    <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#trigger_myrmecochory_seed_carry> ,
+    <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#trigger_eucalypt_canopy_alighting> ,
+    <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#trigger_nonviolent_alert_retreat> .
+<https://ecopunk.org/entity/taxa/nasutitermes-triodiae> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#socket_tarsus_ground> ,
+    <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#socket_mandible_carry> ,
+    <https://ecopunk.org/entity/taxa/nasutitermes-triodiae#socket_perch> .
